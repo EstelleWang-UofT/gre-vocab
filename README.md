@@ -106,4 +106,7 @@ python -c "import nltk; nltk.download('wordnet'); nltk.download('omw-1.4')"
 
 - User-word rows are created lazily on first memorize/like action.
 - Memorized words sort by `memorized_at` descending (newest at top).
-- The Progress page is intentionally out of scope for v1.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
